@@ -1,0 +1,30 @@
+# Ignore dataset
+data/
+*.jpg
+*.jpeg
+*.png
+
+# Ignore model checkpoints
+checkpoints/
+*.pt
+*.pth
+
+# Ignore notebooks checkpoints
+.ipynb_checkpoints/
+
+# Ignore large files
+*.zip
+*.tar.gz
+*.rar
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Ignore temporary files
+*.tmp
+*.swp
